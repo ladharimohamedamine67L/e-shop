@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panier - Luxury Mode</title>
+  <meta name="description" content="Votre panier Luxury Mode. Vérifiez votre sélection, modifiez les quantités et passez à la caisse avec un total mis à jour automatiquement." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">LuxuryMode</a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="produits.html">Produits</a>
+        <a href="panier.html">Panier</a>
+      </nav>
+      <div class="nav-tools">
+        <a class="button button-secondary" href="produits.html">Continuer vos achats</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container cart-page">
+    <section class="section-heading">
+      <h1>Votre panier</h1>
+      <p>Vérifiez les articles, ajustez les quantités et passez à l’achat.</p>
+    </section>
+
+    <div class="cart-content">
+      <div id="cartItems" class="cart-items"></div>
+      <aside class="cart-summary">
+        <h2>Récapitulatif</h2>
+        <p>Total articles : <span id="cartQuantity">0</span></p>
+        <p class="cart-total">Total : <span id="cartTotal">0,00 €</span></p>
+        <button class="button button-primary" id="checkoutButton">Valider la commande</button>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand-footer" href="index.html">LuxuryMode</a>
+        <p>Élégance moderne. Expérience shopping premium.</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>contact@luxurymode.fr</p>
+        <p>+33 1 23 45 67 89</p>
+      </div>
+      <div>
+        <h3>Newsletter</h3>
+        <form id="newsletterForm">
+          <label class="sr-only" for="newsletterEmail">Email</label>
+          <input id="newsletterEmail" type="email" placeholder="Votre email" required />
+          <button class="button button-primary" type="submit">S’inscrire</button>
+        </form>
+      </div>
+      <div>
+        <h3>Suivez-nous</h3>
+        <p>Instagram · Facebook · Pinterest</p>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 Luxury Mode. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

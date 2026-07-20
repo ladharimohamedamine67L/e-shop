@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Détails du produit - Luxury Mode</title>
+  <meta name="description" content="Page de détails du produit Luxury Mode. Découvrez les caractéristiques, le prix et ajoutez l’article à votre panier." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">LuxuryMode</a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="produits.html">Produits</a>
+        <a href="panier.html">Panier</a>
+      </nav>
+      <div class="nav-tools">
+        <a class="button button-secondary" href="panier.html">Panier</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container product-detail-page">
+    <section class="product-details" id="productDetailContainer">
+      <div class="product-image placeholder"></div>
+      <div class="product-info placeholder">
+        <h1 id="detailName">Produit</h1>
+        <p id="detailCategory" class="product-category"></p>
+        <p id="detailDescription"></p>
+        <p class="product-price" id="detailPrice"></p>
+        <button id="detailAddButton" class="button button-primary">Ajouter au panier</button>
+        <a class="button button-outline" href="produits.html">Retour aux produits</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand-footer" href="index.html">LuxuryMode</a>
+        <p>Élégance moderne. Expérience shopping premium.</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>contact@luxurymode.fr</p>
+        <p>+33 1 23 45 67 89</p>
+      </div>
+      <div>
+        <h3>Newsletter</h3>
+        <form id="newsletterForm">
+          <label class="sr-only" for="newsletterEmail">Email</label>
+          <input id="newsletterEmail" type="email" placeholder="Votre email" required />
+          <button class="button button-primary" type="submit">S’inscrire</button>
+        </form>
+      </div>
+      <div>
+        <h3>Suivez-nous</h3>
+        <p>Instagram · Facebook · Pinterest</p>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 Luxury Mode. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

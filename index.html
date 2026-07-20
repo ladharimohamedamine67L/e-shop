@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luxury Mode - Boutique e-commerce</title>
+  <meta name="description" content="Luxury Mode, boutique e-commerce de vêtements haut de gamme. Découvrez des collections élégantes, promotions exclusives et un panier facile à utiliser." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Ecommerce mohamed</a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="index.html">Home</a>
+        <a href="produits.html">Produits</a>
+        <a href="panier.html">Panier</a>
+        <a href="#promotions">Promotions</a>
+        <a href="#avis">Avis</a>
+      </nav>
+      <div class="nav-tools">
+        <form class="search-form" role="search">
+          <label class="sr-only" for="topSearch">Recherche</label>
+          <input id="topSearch" type="search" placeholder="Recherche..." aria-label="Recherche de produits" />
+        </form>
+        <a class="button button-secondary" href="panier.html">Panier</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Nouvelle collection 2026</span>
+          <h1>Mode premium, élégance naturelle</h1>
+          <p>Découvrez des silhouettes modernes et des pièces intemporelles conçues pour une garde-robe sophistiquée.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="produits.html">Voir la collection</a>
+            <a class="button button-outline" href="#promotions">Promotions</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="image/IMG_7878.JPG" alt="Modèle portant une tenue élégante" />
+        </div>
+      </div>
+    </section>
+
+    <section class="categories container" id="categories">
+      <div class="section-heading">
+        <h2>Catégories populaires</h2>
+        <p>Explorez nos meilleures sélections par style et tendance.</p>
+      </div>
+      <div class="categories-grid">
+        <article class="category-card">
+          <h3>Prêt-à-porter</h3>
+          <p>Coupe raffinée, matières nobles et détails sophistiqués.</p>
+        </article>
+        <article class="category-card">
+          <h3>Accessoires</h3>
+          <p>Complétez votre look avec des pièces uniques et luxueuses.</p>
+        </article>
+        <article class="category-card">
+          <h3>Nouveautés</h3>
+          <p>Les dernières tendances de la saison sélectionnées pour vous.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="featured-products container" id="produits">
+      <div class="section-heading">
+        <h2>Produits en vedette</h2>
+        <p>Produits best-sellers et nouveautés à ne pas manquer.</p>
+      </div>
+      <div class="product-grid" id="featuredGrid"></div>
+      <a class="button button-secondary button-center" href="produits.html">Voir tous les produits</a>
+    </section>
+
+    <section class="promotions container" id="promotions">
+      <div class="section-heading">
+        <h2>Promotions exclusives</h2>
+        <p>Offres limitées pour une garde-robe haut de gamme à prix intelligent.</p>
+      </div>
+      <div class="promotions-grid">
+        <article class="promo-card">
+          <h3>-20% sur les vestes</h3>
+          <p>Style impeccable et confort ultime pour toutes les saisons.</p>
+        </article>
+        <article class="promo-card">
+          <h3>Livraison gratuite</h3>
+          <p>Sur toutes les commandes supérieures à 150€.</p>
+        </article>
+        <article class="promo-card">
+          <h3>Pack cadeaux offert</h3>
+          <p>Emballage luxe inclus pour chaque commande.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="testimonials container" id="avis">
+      <div class="section-heading">
+        <h2>Avis clients</h2>
+        <p>Ce que disent nos clients satisfaits.</p>
+      </div>
+      <div class="testimonials-grid">
+        <article class="testimonial-card">
+          <p>« Qualité exceptionnelle et service rapide. Je recommande fortement cette boutique ! »</p>
+          <span>– Clara B.</span>
+        </article>
+        <article class="testimonial-card">
+          <p>« Des pièces élégantes et faciles à porter au quotidien. Le panier est pratique et clair. »</p>
+          <span>– Antoine M.</span>
+        </article>
+        <article class="testimonial-card">
+          <p>« Emballage soigné, livraison rapide et vêtements confortables. Très satisfaite ! »</p>
+          <span>– Léa D.</span>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand-footer" href="index.html">LuxuryMode</a>
+        <p>Élégance moderne. Expérience shopping premium.</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>contact@luxurymode.fr</p>
+        <p>+33 1 23 45 67 89</p>
+      </div>
+      <div>
+        <h3>Newsletter</h3>
+        <form id="newsletterForm">
+          <label class="sr-only" for="newsletterEmail">Email</label>
+          <input id="newsletterEmail" type="email" placeholder="Votre email" required />
+          <button class="button button-primary" type="submit">S’inscrire</button>
+        </form>
+      </div>
+      <div>
+        <h3>Suivez-nous</h3>
+        <p>Instagram · Facebook · Pinterest</p>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 Luxury Mode. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
